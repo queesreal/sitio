@@ -1,0 +1,80 @@
+/* Shared footer on all four pages. */
+body .home-footer {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding: 0 40px;
+}
+body .home-footer-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding-block: 24px;
+    border-top: 1px solid #a0b3d160;
+    border-bottom: 1px solid #a0b3d160;
+}
+body .home-footer .footer-brand {
+    flex: 0 1 auto;
+    min-width: 0;
+    padding-right: 26px;
+    border-right: 1px solid #a0b3d160;
+    font-size: 17px;
+    line-height: 1.3;
+}
+body .home-footer .footer-brand strong { display: block; }
+body .home-footer .footer-brand p {
+    margin: 4px 0 0;
+    color: var(--color-primario);
+    font-size: inherit;
+    line-height: inherit;
+}
+body .home-footer .site-nav {
+    min-width: 0;
+    gap: 8px 24px;
+}
+body .home-footer .footer-motto {
+    margin: 0;
+    padding-block: 20px 28px;
+    color: #b4c8e9;
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.4;
+}
+/* Fill short pages; revealed content continues to push the footer down. */
+.home-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+.home-page > main { flex: 1 0 auto; width: 100%; margin: 0; }
+.home-page > .site-header,
+.home-page > .home-footer { flex-shrink: 0; }
+@media (max-width: 1050px) {
+    body .home-footer { padding-inline: 36px; }
+    body .home-footer-main { gap: 24px; }
+    body .home-footer .footer-brand { font-size: 15px; }
+    body .home-footer .site-nav { column-gap: 16px; }
+}
+@media (max-width: 900px) {
+    body .home-footer-main { flex-direction: column; align-items: stretch; gap: 20px; }
+    body .home-footer .footer-brand { padding-right: 0; border-right: 0; }
+    body .home-footer .site-nav {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 4px;
+    }
+    body .home-footer .site-nav a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        padding-block: 10px;
+        font-size: 14px;
+    }
+    body .home-footer .footer-motto { padding-block: 20px 24px; }
+}
+@media (max-width: 760px) { body .home-footer { padding-inline: 24px; } }
+@media (max-width: 380px) { body .home-footer { padding-inline: 18px; } }

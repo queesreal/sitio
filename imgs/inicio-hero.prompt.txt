@@ -1,0 +1,6 @@
+Tool: built-in imagegen
+Asset: imgs/inicio-hero.png
+Reference: imgs/proto/inicio.png
+Transparent background: true
+
+Use case: background-extraction. Asset type: transparent website hero illustration. Reference image: the supplied Spanish homepage prototype. Create ONLY the large metallic digital human bust from the TOP RIGHT hero section of the reference, preserving its polished liquid chrome surface, electric cyan/blue/violet reflections, sculptural loops swirling behind and around its head and shoulders, and its right half dissolving into fine wireframe and floating tiny glowing squares. The bust is looking slightly left; include the whole head, shoulders and base, with the loops fully inside the canvas. Square asset, generously framed, with the bust occupying most of the canvas. Isolate the illustration on a truly transparent background with natural soft edges and a small subtle blue glow under the base. No webpage, no text, no typography, no buttons, no logos, no UI, no border. This is a single hero art asset to be placed on an existing dark navy homepage.

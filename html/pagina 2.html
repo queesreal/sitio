@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="¿Podés distinguir una fotografía real de una imagen generada con IA? Probá con cinco imágenes y descubrí qué detalles mirar.">
+    <meta name="theme-color" content="#000d21">
+    <title>¿Real o IA? — Poné a prueba tu mirada</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/pagina-2.css">
+    <link rel="stylesheet" href="../css/navigation.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <script src="../js/navigation.js" defer></script>
+    <script src="../js/pagina-2.js" defer></script>
+</head>
+<body class="home-page quiz-page">
+    <a class="skip-link" href="#quiz-title">Saltar al contenido</a>
+    <header class="site-header">
+        <div class="header-inner home-shell">
+            <a class="home-brand" href="../index.html" aria-label="¿Qué es real? — Inicio"><span class="logo" aria-hidden="true"></span></a>
+            <button class="menu-toggle" type="button" aria-controls="header-navigation" aria-expanded="false" aria-label="Abrir menú"><span class="menu-toggle-lines" aria-hidden="true"></span></button>
+            <nav class="site-nav" id="header-navigation" aria-label="Secciones del sitio">
+                <a href="../index.html">INICIO</a>
+                <a href="pagina%203.html">DE LO REAL A LO SINTÉTICO</a>
+                <a class="active" href="pagina%202.html" aria-current="page">¿REAL O IA?</a>
+                <a href="pagina%204.html">NO CONFÍES SOLO EN TUS OJOS</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="quiz-hero" aria-labelledby="quiz-title">
+            <div class="home-shell">
+                <h1 id="quiz-title">¿REAL O IA?</h1>
+                <p>Ya sabés cómo funciona...<br>Intentá distinguirlo</p>
+                <a class="discover-button quiz-start" href="#juego" aria-controls="juego" aria-expanded="false">Comenzar <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+            </div>
+        </section>
+        <section class="quiz-game home-shell" id="juego" tabindex="-1" aria-label="Desafío de cinco imágenes" hidden>
+            <div class="quiz-card">
+                <div class="quiz-game-header">
+                    <div class="quiz-round-position">
+                        <p class="quiz-counter" id="quiz-counter">Imagen 01 de 05</p>
+                        <ol class="quiz-progress" aria-label="Progreso del desafío">
+                            <li aria-label="Imagen 1" aria-current="step"></li>
+                            <li aria-label="Imagen 2"></li>
+                            <li aria-label="Imagen 3"></li>
+                            <li aria-label="Imagen 4"></li>
+                            <li aria-label="Imagen 5"></li>
+                        </ol>
+                    </div>
+                    <div class="quiz-result" id="quiz-result" role="status" aria-live="polite" aria-atomic="true">
+                        <p class="quiz-score-label" id="quiz-score-label">Respuestas correctas:</p>
+                        <p class="quiz-score" id="quiz-score" aria-label="Aciertos acumulados">0 de 0</p>
+                    </div>
+                </div>
+                <div class="quiz-round">
+                    <figure class="quiz-image" aria-describedby="quiz-counter">
+                        <div class="quiz-photo-frame">
+                            <img id="quiz-photo" class="quiz-photo" src="../imgs/ardilla.jpg" width="971" height="500" alt="Imagen 1 del desafío" draggable="false">
+                            <p id="quiz-image-error" class="quiz-image-error" role="alert" hidden>No se pudo cargar la imagen. Volvé a intentarlo.</p>
+                        </div>
+                    </figure>
+                    <div class="quiz-answer-panel">
+                        <div class="quiz-panel-header">
+                            <h2 class="quiz-panel-label" id="quiz-panel-label">OBSERVÁ LA IMAGEN</h2>
+                            <p class="quiz-answer-badge" id="quiz-answer-badge" hidden>Tu respuesta: <strong id="quiz-answer-value"></strong></p>
+                        </div>
+                        <div id="quiz-question">
+                            <p class="quiz-prompt">¿Es una fotografía real o fue generada con inteligencia artificial?</p>
+                            <p class="quiz-choice-hint">Elegí una opción para descubrir la respuesta.</p>
+                        </div>
+                        <div class="quiz-choices" role="group" aria-label="Elegí tu respuesta">
+                            <button class="quiz-choice choice-real" type="button" data-answer="real" aria-pressed="false">REAL</button>
+                            <button class="quiz-choice choice-ai" type="button" data-answer="ai" aria-pressed="false">IA</button>
+                        </div>
+                        <div class="quiz-feedback" id="quiz-feedback" role="status" aria-live="polite" aria-atomic="true" hidden>
+                            <div class="quiz-feedback-heading">
+                                <span class="feedback-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path id="feedback-symbol" d="M8 16l6 6L25 10"/></svg></span>
+                                <h3 id="feedback-title"></h3>
+                            </div>
+                            <p class="quiz-verdict" id="feedback-description"></p>
+                        </div>
+                        <button class="quiz-info-button" id="quiz-info-button" type="button" aria-expanded="false" aria-controls="quiz-info" hidden>Más info <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button>
+                        <p class="quiz-finished-note" id="quiz-finished-note" hidden>Completaste las cinco imágenes. Podés volver a ver las explicaciones o empezar de nuevo.</p>
+                        <div class="quiz-controls">
+                            <button class="quiz-previous" id="quiz-previous" type="button" disabled><span aria-hidden="true">←</span> Anterior</button>
+                            <button class="quiz-next" id="quiz-next" type="button" disabled>Siguiente imagen <span aria-hidden="true">→</span></button>
+                            <button class="quiz-restart" id="quiz-restart" type="button"><span aria-hidden="true">↻</span> Volver a empezar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <article class="quiz-info" id="quiz-info" aria-labelledby="info-title" hidden>
+                <h2 id="info-title"></h2>
+                <div class="quiz-info-grid">
+                    <div class="quiz-info-copy">
+                        <h3>Dónde mirar</h3><p id="info-where"></p>
+                        <h3>Qué podés ver</h3><p id="info-observe"></p>
+                        <h3 id="info-why-title">Por qué es IA</h3><p id="info-why"></p>
+                    </div>
+                    <figure class="quiz-detail" id="quiz-detail" hidden><img id="quiz-detail-image" alt="" loading="lazy"><figcaption id="quiz-detail-caption"></figcaption></figure>
+                </div>
+            </article>
+            <noscript><p>Activá JavaScript para responder y ver las explicaciones de las cinco imágenes.</p></noscript>
+        </section>
+        <section class="quiz-closing home-shell" aria-labelledby="quiz-closing-title">
+            <div class="quiz-closing-grid">
+                <div class="quiz-closing-copy">
+                    <h2 id="quiz-closing-title">PERO NO ES SOLO UN JUEGO</h2>
+                    <p>La dificultad para distinguir entre contenidos reales y sintéticos puede tener consecuencias que van más allá de una imagen engañosa:</p>
+                </div>
+                <ul class="quiz-consequences" aria-label="Consecuencias de los contenidos engañosos">
+                    <li>Desinformación</li>
+                    <li>Fraude</li>
+                    <li>Suplantación de identidad</li>
+                    <li>Manipulación</li>
+                    <li>Contenido íntimo falso</li>
+                    <li>Pérdida de confianza</li>
+                </ul>
+            </div>
+            <p class="quiz-closing-next">Si ya no podemos confiar solamente en lo que vemos, <a href="pagina%204.html">¿qué podemos hacer? <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></p>
+        </section>
+    </main>
+    <footer class="home-footer home-shell">
+        <div class="home-footer-main">
+            <div class="footer-brand"><strong>REALIDAD VS REALIDAD ARTIFICIAL</strong><p>La realidad en la era de lo sintético.</p></div>
+            <nav class="site-nav" aria-label="Secciones al pie">
+                <a href="../index.html">INICIO</a>
+                <a href="pagina%203.html">DE LO REAL A LO SINTÉTICO</a>
+                <a class="active" href="pagina%202.html" aria-current="page">¿REAL O IA?</a>
+                <a href="pagina%204.html">NO CONFÍES SOLO EN TUS OJOS</a>
+            </nav>
+        </div>
+        <p class="footer-motto">Mirar es el primer paso. Verificar también.</p>
+    </footer>
+</body>
+</html>
