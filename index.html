@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Imágenes, voces y videos pueden parecer reales y haber sido creados o manipulados digitalmente. Descubrí la realidad en la era de lo sintético.">
+    <meta name="theme-color" content="#000d21">
+    <title>¿Qué es real? — La realidad en la era de lo sintético</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <script src="js/navigation.js" defer></script>
+    <script src="js/home.js" defer></script>
+</head>
+<body class="home-page" id="inicio">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+        <div class="header-inner home-shell">
+            <a class="home-brand" href="index.html" aria-label="¿Qué es real? — Inicio"><span class="logo" aria-hidden="true"></span></a>
+            <button class="menu-toggle" type="button" aria-controls="header-navigation" aria-expanded="false" aria-label="Abrir menú"><span class="menu-toggle-lines" aria-hidden="true"></span></button><nav class="site-nav" id="header-navigation" aria-label="Secciones del sitio">
+                <a class="active" href="index.html" aria-current="page">INICIO</a>
+                <a href="html/pagina%203.html">DE LO REAL A LO SINTÉTICO</a>
+                <a href="html/pagina%202.html">¿REAL O IA?</a>
+                <a href="html/pagina%204.html">NO CONFÍES SOLO EN TUS OJOS</a>
+            </nav>
+        </div>
+    </header>
+    <main id="contenido">
+        <section class="home-hero" aria-labelledby="hero-title">
+            <div class="home-shell hero-inner">
+                <div class="hero-copy">
+                    <h1 id="hero-title"><span class="hero-title-line hero-title-top">¿QUÉ ES</span> <span class="hero-title-line hero-title-bottom">REAL?</span></h1>
+                    <h2>La realidad en la era de lo sintético</h2>
+                    <p>Imágenes, voces y videos pueden parecer completamente reales aunque hayan sido generados o manipulados digitalmente...</p>
+                    <a class="discover-button" href="#antes" aria-controls="home-continuation" aria-expanded="false">DESCUBRILO <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+                </div>
+                <img class="hero-art" src="imgs/inicio-hero.png" width="1254" height="1254" alt="Busto metálico con reflejos azules y violetas: una mitad se transforma en una malla digital y píxeles." fetchpriority="high" decoding="async">
+            </div>
+        </section>
+        <div id="home-continuation" hidden>
+        <section class="home-history" id="antes" tabindex="-1" aria-labelledby="history-title">
+            <div class="home-shell history-inner">
+                <h2 id="history-title">ANTES,<br>VER ERA<br><span>CREER</span></h2>
+                <div class="history-copy">
+                    <p>Durante mucho tiempo, la fotografía, el audio y el video estuvieron asociados a la idea de <strong>registro y evidencia.</strong> Una imagen o una grabación funcionaban como una forma de demostrar que una persona, un lugar o un acontecimiento habían existido.</p>
+                    <p>Con la llegada de las <strong>herramientas digitales,</strong> la edición comenzó a modificar cada vez más esos registros. El retoque, los montajes y los filtros hicieron que la imagen dejara de ser una representación completamente directa de la realidad.</p>
+                </div>
+            </div>
+        </section>
+        <section class="home-synthetic home-shell" id="ver-creer" aria-labelledby="synthetic-title">
+            <h2 id="synthetic-title">VER <span class="gradient">≠</span> CREER</h2>
+            <p class="synthetic-intro">Hoy, la inteligencia artificial lleva esa transformación un paso más allá:<br class="desktop-break"> ya no es necesario partir siempre de algo real para modificarlo. También es posible generar contenidos completamente nuevos con apariencia auténtica.</p>
+            <div class="media-grid">
+                <article class="media-card">
+                    <svg class="media-icon" viewBox="0 0 80 80" fill="none" aria-hidden="true"><rect x="12" y="13" width="56" height="54" rx="7"/><circle cx="54" cy="29" r="6"/><path d="m14 56 18-20 30 31"/></svg>
+                    <h3>IMAGEN</h3>
+                    <p>Imágenes generadas o modificadas digitalmente.</p>
+                </article>
+                <article class="media-card">
+                    <svg class="media-icon" viewBox="0 0 80 80" fill="none" aria-hidden="true"><rect x="9" y="17" width="62" height="47" rx="12"/><path d="m34 29 18 12-18 12Z"/></svg>
+                    <h3>VIDEO</h3>
+                    <p>Videos alterados o creados con inteligencia artificial.</p>
+                </article>
+                <article class="media-card">
+                    <svg class="media-icon" viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="M8 37v6m10-14v22m11-30v38m11-49v60m11-49v38m11-30v22m10-14v6"/></svg>
+                    <h3>VOZ</h3>
+                    <p>Voces sintéticas<br>o audios<br>clonados.</p>
+                </article>
+                <article class="media-card">
+                    <svg class="media-icon" viewBox="0 0 80 80" fill="none" aria-hidden="true"><rect x="17" y="11" width="46" height="58" rx="6"/><path d="M28 27h24M28 39h24M28 51h15"/></svg>
+                    <h3>TEXTO</h3>
+                    <p>Textos producidos de forma automática por IA.</p>
+                </article>
+            </div>
+            <aside class="synthetic-note" id="mirada-critica" aria-label="Qué es la realidad sintética">
+                <p>Estos contenidos forman parte de lo que podemos llamar <strong>realidad sintética:</strong> representaciones creadas o manipuladas digitalmente que pueden parecer auténticas aunque no correspondan necesariamente a lo que ocurrió.</p>
+            </aside>
+        </section>
+        </div>
+    </main>
+    <footer class="home-footer home-shell">
+        <div class="home-footer-main">
+            <div class="footer-brand"><strong>REALIDAD VS REALIDAD ARTIFICIAL</strong><p>La realidad en la era de lo sintético.</p></div>
+            <nav class="site-nav" aria-label="Secciones al pie">
+                <a class="active" href="index.html" aria-current="page">INICIO</a>
+                <a href="html/pagina%203.html">DE LO REAL A LO SINTÉTICO</a>
+                <a href="html/pagina%202.html">¿REAL O IA?</a>
+                <a href="html/pagina%204.html">NO CONFÍES SOLO EN TUS OJOS</a>
+            </nav>
+        </div>
+        <p class="footer-motto">Mirar es el primer paso. Verificar también.</p>
+    </footer>
+</body>
+</html>
